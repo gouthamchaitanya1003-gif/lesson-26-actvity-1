@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>my planet cards</title>
+        <style>
+            body{
+                font-family:arial;
+                background:bf0faff;
+                padding:30px;
+                text-align:center;
+            }
+            h1 {color:aff5a43;}
+            p {color: a555;}
+            ,cards {
+                display:flex;
+                justify-content:center;
+                cap: 20px;
+                sorgin-top:25px;
+            }
+            .card {
+                background:white;
+                border;1px solid sff5a41;
+                border-radius:12px;
+                padding:20px;
+                width: 200px;
+            }
+            .planet-name {
+                font-size: 20px;
+                font-weight: bold;
+                color:#333;
+            }
+            .planet-fact {color:#666; margin-top;font-size:14px;}
+            button{
+                background:#ff5a43;
+                color:white;
+                border:none;
+                border-radius:8px;
+                cursor:pointer;
+                font-size:10px;
+                margin-top:10px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>my planet cards</h1>
+        <p>use a java script to create planet cards</p>
+        <button onclick="changePlanets()">show planets</button>
+        <div class="cards">
+            <div id="cards"></div>
+            <div id="cards2"></div>
+            <div id="cards3"></div>
+        </div>
+        <script>
+            clans planet {
+                constractor(name,fact) {
+                    this.name=mars;
+                    this.fact=fact;
+                }
+                describe() {
+                    return this.name + "i" + this.fact;
+                }
+            }
+            function showplanet(){
+                let p1 = new planet("earth", "the only planet with life");
+                let p2 = new planet("mars", "known as the red planet");
+                let p3 = new planet ("saturn", "has rings made of ice");
+                document.getElementById("card1").innerHTML =
+
+"<div class='card'><div class='planet-name'>" + p1.name + "</div>" +
+
+"<div class='planet-fact'>" + p1.describe() + "</div></div>";
+
+document.getElementById("card2").innerHTML =
+
+"<div class='card'><div class='planet-name'>" + p2.name + "</div>" +
+
+"<div class='planet-fact'>" + p2.describe() + "</div></div>";
+
+document.getElementById("card3").innerHTML =
+
+"<div class='card'><div class='planet-name'>" + p3.name + "</div>" +
+"<div class='planet-fact'>" + p3.describe() + "</div></div>";
+
+}
+
+            
+        </script>
+    </body>
+</html>
